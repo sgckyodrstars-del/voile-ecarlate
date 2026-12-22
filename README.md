@@ -1,20 +1,24 @@
-# Voile Écarlate — téléchargements (PC Windows)
+# Voile Écarlate — liens de téléchargement (PC Windows)
 
 Action-RPG 3D en trois mondes. Version **2.2.0** du 22 décembre 2026.
 
+Cette page ne contient pas les fichiers du jeu : elle donne les liens pour les télécharger.
+
 ## Télécharger la version 2.2.0
 
-Les fichiers sont hébergés sur qu.ax avec l'option de conservation « Permanent » : les liens ne dépendent pas de Freebuff et restent valables après sa fermeture.
+Les fichiers sont hébergés sur qu.ax, en dehors de Freebuff, avec l'option « Permanent » de qu.ax : aucune date d'expiration n'est fixée. qu.ax ne garantit toutefois pas une conservation éternelle (les fichiers très longtemps non consultés peuvent être retirés). Après le téléchargement, gardez le zip sur votre PC.
 
 | Fichier | Taille | Lien |
 |---|---|---|
 | Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 306 090 octets (249,2 Mio) | https://qu.ax/oA16x |
 | Installateur Windows (zip contenant `VoileEcarlate-Setup-2.2.0.exe`) | 204 980 056 octets (195,5 Mio) | https://qu.ax/y19pR |
 
+Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
+
 ## Installation
 
-1. Téléchargez le zip portable ou l'installateur, puis décompressez-le.
-2. Windows peut afficher « Windows a protégé votre ordinateur » car l'exécutable n'est pas signé : cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
+1. Décompressez le zip téléchargé.
+2. Windows peut afficher « Windows a protégé votre ordinateur », car l'exécutable n'est pas signé : cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
 3. Lancez le jeu. La sauvegarde et les réglages sont enregistrés dans `%APPDATA%\Voile Écarlate`.
 
 ## Empreintes SHA-256
