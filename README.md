@@ -10,8 +10,8 @@ Les fichiers sont hébergés sur qu.ax, en dehors de Freebuff, avec l'option « 
 
 | Fichier | Taille | Lien |
 |---|---|---|
-| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 362 893 octets (249,3 Mio) | https://qu.ax/VVaUj |
-| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 678 796 octets (195,2 Mio) | https://qu.ax/UWLZV |
+| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 363 001 octets (249,3 Mio) | https://qu.ax/Z5QVi |
+| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 663 965 octets (195,2 Mio) | https://qu.ax/uF5nr |
 
 Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 
@@ -45,9 +45,9 @@ Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 ## Empreintes SHA-256
 
 ```
-f3337f82f0faa8f7c7f2fdece369e3b36d7fd71f1df34e2e1bf45939892a28e0  VoileEcarlate-2.5.0-win-x64.zip
-a248879dbaf862589b2b860ae59b5e8e31764f94ee60dd4f075f024e9cdf3633  VoileEcarlate-2.5.0-installeur.zip
-690bf402738ca1030d3b67094d96091696410802592a11c96eae8c4c487bc14d  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
+9728481367fe20b2ae7b1988722bac1af03cbb39299eba30a747436481869df7  VoileEcarlate-2.5.0-win-x64.zip
+30493951e291d1bc91fb126739756570a53aa2f583fca46360dc5e93123450af  VoileEcarlate-2.5.0-installeur.zip
+8d0dd14147a1d04ce0281317ba8f0c6e7f2c298ecbf0a8a9a7a2605fb978965d  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
 ```
 
 Le jeu ne demande ni navigateur ni connexion Internet.
