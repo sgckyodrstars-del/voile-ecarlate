@@ -10,8 +10,8 @@ Les fichiers sont hébergés sur qu.ax, en dehors de Freebuff, avec l'option « 
 
 | Fichier | Taille | Lien |
 |---|---|---|
-| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 354 850 octets (249,2 Mio) | https://qu.ax/jXjrJ |
-| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 706 589 octets (195,2 Mio) | https://qu.ax/KGcpi |
+| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 355 668 octets (249,2 Mio) | https://qu.ax/IRCUN |
+| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 675 246 octets (195,2 Mio) | https://qu.ax/9kNbX |
 
 Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 
@@ -25,7 +25,7 @@ Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 - **15 quêtes secondaires** : 9 éliminations (les 9 boss secondaires), 3 collectes (4 braises froides, 3 cornes d'obsidienne, 3 plumes célestes à rapporter) et 3 messages ; récompenses de 220 à 800 âmes, suivi sous l'objectif.
 - **Sauvegarde v3** : armes possédées et équipée, quêtes, boss secondaires vaincus, inventaire de matériaux du butin et statistiques du héros ; les sauvegardes 2.4.0 et antérieures restent lisibles.
 - **Carte moins vide** : 17 018 colliders de décor sauvage + 120 colliders de villages = 17 668 colliders solides ; mares de lave et décor sauvage évitent les villages et les arènes des boss secondaires.
-- **Corrections du passage navigateur (23 décembre 2026)** : suivi de quête placé sous la carte d'objectif sur petit écran, indice souris qui ne recouvre plus l'invite ni le dialogue, affichage tactile corrigé (invite clavier masquée, bouton « Parler » au-dessus des actions, flacon, arme et commandes pendant un dialogue).
+- **Corrections du passage navigateur (23 décembre 2026)** : suivi de quête placé sous la carte d'objectif sur petit écran, indice souris qui ne recouvre plus l'invite ni le dialogue, affichage tactile corrigé (invite clavier masquée, bouton « Parler » au-dessus des actions, flacon, arme et commandes pendant un dialogue). Contrôle final sur 13 tailles d'écran (320 × 568 à 1920 × 1080) : aucun chevauchement du HUD.
 
 ## Installation
 
@@ -36,9 +36,9 @@ Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 ## Empreintes SHA-256
 
 ```
-0a4ac5e3597fb8db552497e9768aadb1a8f1f0ec5e3dd8ebd41ac559762e1cfa  VoileEcarlate-2.5.0-win-x64.zip
-b73d4524424cddfb594886b4b5a15d3996fbed9f4e8e54721cbb46965ef62c3b  VoileEcarlate-2.5.0-installeur.zip
-454345992b1416497ad58fa6d111aa29691fa86a53441384095b38421887d00e  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
+7248badd34aad5e023fe116538f81229f8063f1389ca4f72f561045acc86fd30  VoileEcarlate-2.5.0-win-x64.zip
+09de9b8b39cc89a807b77f1958a1f640fb165cd49a6e5249478a3b63431ea1eb  VoileEcarlate-2.5.0-installeur.zip
+cbac2abf02879c9164953d0c80f386aa768a301ac01b9535f681129eedf3edbb  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
 ```
 
 Le jeu ne demande ni navigateur ni connexion Internet.
