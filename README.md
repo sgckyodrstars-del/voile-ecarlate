@@ -10,8 +10,8 @@ Les fichiers sont hébergés sur qu.ax, en dehors de Freebuff, avec l'option « 
 
 | Fichier | Taille | Lien |
 |---|---|---|
-| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 361 914 octets (249,3 Mio) | https://qu.ax/z5P4T |
-| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 666 256 octets (195,2 Mio) | https://qu.ax/DRvq0 |
+| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 362 893 octets (249,3 Mio) | https://qu.ax/VVaUj |
+| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 678 796 octets (195,2 Mio) | https://qu.ax/UWLZV |
 
 Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 
@@ -23,7 +23,7 @@ Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 - **Créatures errantes** : autour du héros, jusqu'à 8 hostiles dans le royaume déchu et 4 en Terre du Rituel ; aucun dans le royaume choisi ni avant le choix.
 - **Cohérence du choix du clan** : le clan choisi reste sain, accueillant et allié. Le sceau du Chaos se rompt et frappe le seul clan adverse : si vous choisissez les Anges, seuls les Démons sont corrompus (villages violacés, habitants remplacés par des Éteints, 8 hostiles du Chaos) ; si vous choisissez les Démons, seuls les Anges succombent.
 - **Cinématique de la rupture du sceau** (10,4 s, 2,4 s en mouvement réduit) : le parchemin se referme, le sceau se rompt au-dessus de la forteresse du clan adverse (frappe à 3,3 s), le héros renaît sous sa nouvelle voie à 7,0 s. Capture : `captures/27-cinematique-sceau-frappe.png`.
-- **Vérifications** : `scripts/check-250.mjs` : 10 732 contrôles réussis, 0 échec, dont une section « monde ouvert, cinematique du sceau et coherence (2.6.0) ».
+- **Vérifications** : `scripts/check-250.mjs` : 10 749 contrôles réussis, 0 échec, dont une section « monde ouvert, cinematique du sceau et coherence (2.6.0) » de 52 contrôles.
 
 ## Nouveautés 2.5.0 (conservées)
 
@@ -45,9 +45,9 @@ Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 ## Empreintes SHA-256
 
 ```
-1da13bced8f4ac02f8ac4c2f9d9414a758124a5fecd5e90002f2821da362f110  VoileEcarlate-2.5.0-win-x64.zip
-a6f40e31665fb4c3e484023657c350c41d76a96ded00777b4b502c6912138e45  VoileEcarlate-2.5.0-installeur.zip
-8abcae7c3eae4a918d9fffd4fe72d0839c42c0367d9978f1e9b518f0dc944b10  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
+f3337f82f0faa8f7c7f2fdece369e3b36d7fd71f1df34e2e1bf45939892a28e0  VoileEcarlate-2.5.0-win-x64.zip
+a248879dbaf862589b2b860ae59b5e8e31764f94ee60dd4f075f024e9cdf3633  VoileEcarlate-2.5.0-installeur.zip
+690bf402738ca1030d3b67094d96091696410802592a11c96eae8c4c487bc14d  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
 ```
 
 Le jeu ne demande ni navigateur ni connexion Internet.
