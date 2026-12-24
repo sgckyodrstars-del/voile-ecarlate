@@ -1,6 +1,6 @@
 # Voile Écarlate — liens de téléchargement (PC Windows)
 
-Action-RPG 3D en trois mondes. Édition **2.6.0** du 23 décembre 2026 (paquet 2.5.0).
+Action-RPG 3D en trois mondes. Édition **2.6.0** du 24 décembre 2026 (paquet 2.5.0).
 
 Cette page ne contient pas les fichiers du jeu : elle donne les liens pour les télécharger.
 
@@ -10,20 +10,21 @@ Les fichiers sont hébergés sur qu.ax, en dehors de Freebuff, avec l'option « 
 
 | Fichier | Taille | Lien |
 |---|---|---|
-| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 363 001 octets (249,3 Mio) | https://qu.ax/Z5QVi |
-| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 663 965 octets (195,2 Mio) | https://qu.ax/uF5nr |
+| Version portable (zip) : décompressez, puis lancez « Voile Écarlate.exe » | 261 381 069 octets (249,3 Mio) | https://qu.ax/ssB58 |
+| Installateur Windows (zip contenant `VoileEcarlate-Setup-2.5.0.exe`) | 204 715 178 octets (195,2 Mio) | https://qu.ax/tSzDZ |
 
 Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 
-## Nouveautés 2.6.0 — monde ouvert, cinématique du sceau, cohérence des clans
+## Nouveautés 2.6.0 — repérage et voyage rapide, monde ouvert, cinématique du sceau, cohérence des clans
 
+- **Repérage et voyage rapide** : une **boussole** en bas de l'écran indique l'objectif (losange doré), la cible de la quête active (losange cyan) et les boss secondaires non vaincus à 3 200 m ou moins (losange violet portant leur niveau), avec la distance et une flèche sur le bord quand la cible est hors champ. La **carte du Voile** (touche **M**, bouton du HUD ou de la pause) montre les trois royaumes, les 18 villages (visité, non visité, corrompu), les 9 boss secondaires (niveau et nom), l'objectif, la position du héros et un zoom « Cœur du royaume » (Cathédrale, Temple, trois autels). Depuis la carte, le **voyage rapide** mène aux trois autels et aux villages déjà visités (un village est découvert à 12 m de son emprise) ; il est bloqué pendant un combat de gardien. Détails : `docs/NAVIGATION_2.6.md`. Captures : `captures/nav_boussole_2.6.png`, `captures/nav_carte_2.6.png`.
 - **Monde ouvert** : les portes de brume, l'écran de chargement, les arènes séparées de `x = ±520` et le verrou invisible de la Cathédrale sont supprimés. On marche sans interruption d'un royaume à l'autre ; les falaises qui fermaient la vallée humaine ont disparu. La Cathédrale du Voile se visite librement : le Séraphin Rongé y dort tant que les sceaux de l'Abîme et du Ciel ne sont pas brisés.
 - **Hérauts en plein monde** : le Seigneur des Cendres Éteintes vous attend à la forteresse de l'ouest (x = −146), l'Archange du Voile Écarlate au sanctuaire de l'est (x = 146). On les éveille en s'approchant à moins de 24 m ; si on s'éloigne de plus de 42 m, le gardien regagne son sanctuaire, se soigne et se rendort. Après la chute du Séraphin, le Cœur du Chaos s'éveille dans la Cathédrale dès qu'on s'en est éloigné de 32 m puis qu'on y revient. En phase 2, le ciel rougit et les braises s'embrasent au sanctuaire du gardien.
 - **Carte moins vide** : 120 lieux remarquables (40 par royaume : fermes, camps, tours…) et 100 ensembles de bord de route (2 160 instances, 490 colliders), soit **18 058 colliders** au total (17 014 de décor sauvage, 490 des lieux sauvages, 120 des villages, 354 du noyau, 80 des grands espaces). Le décor évite les chaussées (marge de 9 m), les villages et les sanctuaires.
 - **Créatures errantes** : autour du héros, jusqu'à 8 hostiles dans le royaume déchu et 4 en Terre du Rituel ; aucun dans le royaume choisi ni avant le choix.
 - **Cohérence du choix du clan** : le clan choisi reste sain, accueillant et allié. Le sceau du Chaos se rompt et frappe le seul clan adverse : si vous choisissez les Anges, seuls les Démons sont corrompus (villages violacés, habitants remplacés par des Éteints, 8 hostiles du Chaos) ; si vous choisissez les Démons, seuls les Anges succombent.
 - **Cinématique de la rupture du sceau** (10,4 s, 2,4 s en mouvement réduit) : le parchemin se referme, le sceau se rompt au-dessus de la forteresse du clan adverse (frappe à 3,3 s), le héros renaît sous sa nouvelle voie à 7,0 s. Capture : `captures/27-cinematique-sceau-frappe.png`.
-- **Vérifications** : `scripts/check-250.mjs` : 10 749 contrôles réussis, 0 échec, dont une section « monde ouvert, cinematique du sceau et coherence (2.6.0) » de 52 contrôles.
+- **Vérifications** : `scripts/check-250.mjs` : 10 876 contrôles réussis, 0 échec, dont 127 pour « navigation 2.6.0 (boussole, carte, voyage rapide) », 52 pour « monde ouvert, cinematique du sceau et coherence (2.6.0) » et 20 pour la course sans endurance et le vol des Anges.
 
 ## Nouveautés 2.5.0 (conservées)
 
@@ -45,11 +46,11 @@ Cliquez sur le lien, puis sur le bouton « Download » de la page qu.ax.
 ## Empreintes SHA-256
 
 ```
-9728481367fe20b2ae7b1988722bac1af03cbb39299eba30a747436481869df7  VoileEcarlate-2.5.0-win-x64.zip
-30493951e291d1bc91fb126739756570a53aa2f583fca46360dc5e93123450af  VoileEcarlate-2.5.0-installeur.zip
-8d0dd14147a1d04ce0281317ba8f0c6e7f2c298ecbf0a8a9a7a2605fb978965d  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
+992280375ec893502a1f417764207455fb0ed751a0df8da4e996f6976393fffb  VoileEcarlate-2.5.0-win-x64.zip
+a5adeb3c5c36139114671855373692e8a053479e781cb8ed99783311f9c4ecef  VoileEcarlate-2.5.0-installeur.zip
+dec462824ec0922e85ff4e04115fcedfd73a6aa7378381ff7749bbe6b8879405  VoileEcarlate-Setup-2.5.0.exe (contenu de l'installeur zip)
 ```
 
 Le jeu ne demande ni navigateur ni connexion Internet.
 
-Limites connues : le paquet n'a pas été lancé sur un vrai Windows lors de la préparation ; les bords extérieurs des mondes démon et ange sont des bornes invisibles ; les gardiens dans la Cathédrale peuvent rester collés au mur nord de la nef.
+Limites connues : le paquet n'a pas été lancé sur un vrai Windows lors de la préparation ; le rendu tactile mobile n'a pas été essayé sur un appareil réel ; les bords extérieurs des mondes démon et ange sont des bornes invisibles ; les gardiens dans la Cathédrale peuvent rester collés au mur nord de la nef.
